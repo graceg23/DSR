@@ -1,0 +1,281 @@
+@charset "UTF-8";
+/* CSS Document */
+body {	margin: 0; }
+.header {
+  width: 1440px;
+height: 73px;
+flex-shrink: 0;
+background: rgba(217, 217, 217, 0.50);
+}
+.head {
+  text-decoration: none;
+  margin: 20px;
+  float: right;
+  flex-shrink: 0;
+  color: #000;
+  font-family: "Josefin Sans";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.headerimage {
+  width: 1484px;
+  height: 998px;
+  flex-shrink: 0;
+ 
+}
+.title {
+  float: left;
+  display: flex;
+  color: white;
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  justify-content: center;
+  margin: 0;
+  background-image: url(../images/Background.png);
+   width: 1440px;
+height: 925px;
+flex-shrink: 0;
+aspect-ratio: 742/499; 
+text-align: center;
+align-items: center;
+
+}
+
+
+h2{
+  float: left;
+  width: 303px;
+  height: 37px;
+  flex-shrink: 0;
+  color: #000;
+  text-align: center;
+  font-family: "Josefin Sans";
+  font-size: 64px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.projects {
+ 
+  float: left;
+  text-align: center;
+  padding: 0;
+}
+
+.projects h2 {
+  float: left;
+  font-size: 64px;
+  margin-bottom: 30px;
+ width: 1440px;
+}
+
+.project {
+  float: left;
+  width: 230px;
+  margin-top: 20px;
+  margin-right: 60px;
+  margin-left: 60px;
+}
+
+.project h3 {
+  font-size: 18px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.studio h2 {
+  float: left;
+  font-size: 64px;
+  margin-bottom: 30px;
+ width: 1440px;
+ float: left;
+}
+.studioImg { 
+margin-top: 50px;
+}
+.StudioText {
+  float: left;
+  width: 616px;
+height: 142px;
+flex-shrink: 0;
+color: #000;
+font-family: "Josefin Sans";
+font-size: 13px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+margin: 60px;
+margin-top: 100px;
+}
+.meet-title { 
+  width: 1440px;
+  float: left;
+  text-align: center;
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 48px;
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+.meet-us {
+  width: 1440px;
+  float: left;
+  text-align: center;
+  background-color: #fff;
+  color: #000;
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 64px;
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+
+.meet-us h2 {
+  font-size: 64px;
+  text-align: center;
+  margin-top: 60px;
+  margin-bottom: 60px;
+  width: 1440px;
+}
+
+.meet-profile {
+  display: inline-block;
+  width: 420px;
+  vertical-align: top;
+  text-align: left;
+  margin: 60px
+}
+
+.meet-profile h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.meet-profile p {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.meet-names {
+  width: 1440px;
+  float: left;
+  text-align: left;
+  margin-top: 60px;
+  margin-left: 60px
+}
+
+
+.meet-names p {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.6;
+  margin: 0;
+}
+
+h4{
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.principals {
+  margin-left: 60px;
+  float: left;
+}
+.associates {
+  margin-left: 60px;
+  float: left;
+}
+
+.associatePrincipals {
+ margin-left: 60px;
+  float: left;
+}
+.senior associates {
+ margin-left: 60px;
+  float: left;
+}
+.staff {
+ margin-left: 60px;
+  float: left;
+}
+.staff1 {
+ margin-left: 70px;
+  float: left;
+  padding-right: 20px;
+}
+.staff2 {
+ margin-left: 70px;
+ float: left;
+ padding-right: 20px;
+}
+.staff3 {
+ margin-left: 70px;
+  float: left;
+  margin-right:20px;
+}
+
+.contactText {
+  text-align: center
+}
+.contact { 
+  font-size: 24px;
+    text-align: center
+}
+
+.ntyPhoto { 
+  margin-left: 140px;
+}
+.newsbody { 
+  text-align: center;
+  padding-right: 640px;
+}
+.momaPhoto { 
+  margin-left: 760px;
+  margin-top: -600px;
+  padding-bottom: 110px;
+}
+.newsbody2 { 
+  text-align: center;
+  position: relative;
+  top: -110px;
+  padding-left: 640px;
+}
+.ntyPic { 
+  margin-left: 140px;
+}
+.newsbody3 { 
+  text-align: center;
+  padding-right: 640px;
+}
+.wsjPic { 
+  margin-left: 760px;
+  margin-top: -600px;
+  padding-bottom: 110px;
+}
+.newsbody4 { 
+  text-align: center;
+  position: relative;
+  top: -110px;
+  padding-left: 640px;
+}
+.footerText { 
+  font-family: josefin sans;
+  text-align: center;
+  font-size: 14px;
+  color: black; 
+  
+}
+.culture {
+  font-family: josefin sans;
+  text-decoration: none;
+  color: black;
+  text-align: center;
+  font-size: 18px;
+  margin-top: 15px;
+  font-weight: bold;
+}
