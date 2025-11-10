@@ -34,7 +34,7 @@ a {
   font-weight: 700;
   justify-content: center;
   margin: 0;
-  background-image: url(../images/BackgroundBroad.png);
+  background-image: url(../images/BackgroundPina.png);
    width: 1440px;
 height: 480px;
 flex-shrink: 0;
@@ -55,3 +55,8 @@ font-style: normal;
 font-weight: 400;
 line-height: normal;
 }
+.footerText { 
+  font-family: "Josefin Sans";
+  text-align: center;
+  font-size: 14px;
+  color: black; }

@@ -2,7 +2,8 @@
 /* CSS Document */
 body {	margin: 0; }
 .header {
-  width: 1440px;
+position:  sticky;
+width: 1440px;
 height: 73px;
 flex-shrink: 0;
 background: rgba(217, 217, 217, 0.50);
@@ -59,7 +60,7 @@ h2{
   line-height: normal;
 }
 .projects {
- 
+ font-family: "Josefin Sans";
   float: left;
   text-align: center;
   padding: 0;
@@ -81,6 +82,7 @@ h2{
 }
 
 .project h3 {
+  float: left;
   font-size: 18px;
   margin-top: 10px;
   font-weight: bold;
@@ -264,18 +266,23 @@ h4{
   padding-left: 640px;
 }
 .footerText { 
-  font-family: josefin sans;
+  font-family: "Josefin Sans";
   text-align: center;
   font-size: 14px;
   color: black; 
   
 }
 .culture {
-  font-family: josefin sans;
+  margin-top: 10px;
   text-decoration: none;
-  color: black;
+ font-family: "Josefin Sans";
   text-align: center;
-  font-size: 18px;
-  margin-top: 15px;
+  padding: 0;
+  float: left;
   font-weight: bold;
+  font-size: 18px;
+  color: black;
+}
+.logo {
+ background-image: url(../images/DSR_logo.png);
 }
