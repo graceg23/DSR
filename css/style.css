@@ -1,6 +1,10 @@
 @charset "UTF-8";
 /* CSS Document */
 body {	margin: 0; }
+
+html {
+  scroll-behavior: smooth;
+}
 .header {
 position:  sticky;
 width: 1440px;
